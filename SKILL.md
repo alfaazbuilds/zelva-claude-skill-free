@@ -633,3 +633,8 @@ If anything new is needed (scene/character/chart/environment),
 generate/code it yourself as a reusable component, QA it, add it to
 the library — never substitute, never flat background, never invent data.
 ```
+
+## Public Drive Assets
+
+Follow this public Drive assets link for SFX, music, and transitions: https://drive.google.com/drive/folders/17k2G2CuApBkVSMKY0UUhKeVnrvhgLtgj
+
